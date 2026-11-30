@@ -4,7 +4,7 @@
 }
 #cabecera{
     font-size: 2em;
-    margin-bottom: 0,5em;
+    margin-bottom: 0.5em;
 }
 #menu{
     margin-bottom: 2em;
@@ -12,19 +12,20 @@
 li{
     display: inline-block;
 }
-a{
+#menu a{
     color:rgb(31, 106, 245);
     text-decoration: none;
+
 }
-a:hover{
+#menu a:hover{
     color:black;
 }
 #contenido{
     background-color: grey;
     border: 2px solid red;
-    color: white
+    color: white;
 }
 .articulo h2{
-    font-family: verdana;
+    font-family: verdana, sans-serif;
     color:red
 }
