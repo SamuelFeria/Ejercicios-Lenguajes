@@ -5,15 +5,76 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ejercicio 6</title>
     <style>
+        body{
+            width:100%;
 
+        }
+        div{
+            display: flex;
+            width: 33%;
+            height: 33%;
+            border: 1px solid black;
+            padding: 10px;
+
+        }
+        .spacing{
+
+            border: none;
+        }
+        .amarillo{
+            background-color: yellow;
+        }
+        .azul{
+            background-color: blue;
+        }
+        .rojo{
+            background-color: red;
+        }
+        #verde{
+            background-color: green;
+        }
+        #negro{
+            background-color: black;
+            color:white;
+        }
+        #circulo{
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
     </style>
 </head>
 <body>
-    <div class="colombia"></div>
-    <div id="francia"></div>
-    <div id="italia"></div>
-    <div id="alemania"></div>
-    <div id="japon"></div>
-    <div id="polonia"></div>
+    <!-- Colombia-->
+        <div class="amarillo">colombia</div>
+        <div class="azul"></div>
+        <div class="rojo"></div>
+        <div class="spacing"></div>
+    <!-- Francia-->
+        <div class="rojo">francia</div>
+        <div></div>
+        <div class="azul"></div>
+        <div class="spacing"></div>
+    <!-- Italia-->
+        <div id="verde">italia</div>
+        <div ></div>
+        <div class="rojo"></div>
+        <div class="spacing"></div>
+    <!-- Alemania-->
+        <div id="negro">alemania</div>
+        <div class="rojo"></div>
+        <div class="amarillo"></div>
+        <div class="spacing"></div>
+    <!-- Japon-->
+        <div>japon
+        <div class="rojo" id="circulo"></div>
+        </div>
+        <div class="spacing"></div>
+    <!-- Polonia-->
+        <div>polonia</div>
+        <div class="rojo"></div>
 </body>
 </html>
