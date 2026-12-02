@@ -9,14 +9,19 @@
             width: 80%;
         }
         div{
-            display:flex;
-            float:right;
-            align-items: center;
+            position: fixed;
+            top: 50%;
+            right: 5%;
+            /*Esto lo he buscado y hace: transform: mueve el elemento; translateY(-50%) lo sube la mitad de su propia altura*/
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
         
         }
         img{
-            width: 30px;
-            height: 30px;
+            width: 40px;
+            height: 40px;
+            margin-bottom: 10px;
         }
     </style>
 </head>
@@ -26,13 +31,13 @@
     <p>Sed eu eros quis orci interdum sollicitudin vehicula scelerisque massa. Nunc et aliquam leo, vel molestie mi. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Aliquam erat volutpat. Morbi ac nibh risus. Quisque nulla risus, lacinia nec massa a, bibendum consectetur lacus. Donec porttitor aliquet eros a cursus. Ut turpis metus, bibendum in vehicula in, laoreet at dui. Phasellus eleifend justo vel malesuada maximus. Cras ultricies laoreet magna mollis accumsan. Maecenas dignissim, libero bibendum euismod finibus, metus risus fringilla augue, eu volutpat dolor dui in tortor. Cras fringilla metus nulla. Phasellus faucibus purus tempor enim cursus, ut aliquet eros semper. Suspendisse sit amet libero metus.</p>
     <div>
         <!-- Facebook-->
-        <img src="./img/facebook.png" alt="">
+        <img src="./img/facebook.png" alt="facebbok">
         <!-- YouTube-->
-        <img src="./img/linkedin.png" alt="">
+        <img src="./img/linkedin.png" alt="linkedin">
         <!-- Linkedin-->
-        <img src="./img/youtube.png" alt="">
+        <img src="./img/youtube.png" alt="youtube">
         <!-- Instagram-->
-        <img src="./img/instagram.png" alt="">
+        <img src="./img/instagram.png" alt="instagram">
     </div>
 </body>
 </html>

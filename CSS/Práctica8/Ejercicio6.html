@@ -6,77 +6,59 @@
     <title>Ejercicio 6</title>
     <style>
         body{
-            width:180px;
+            display: flex;
+            flex-wrap: wrap;
             
 
         }
-        div{
-            display: flex;
-            width: 33%;
-            height: 33%;
+        .bandera{
+            width: 30%;
+            height: 135px;
+            margin: 1.5%;
             border: 1px solid black;
-            padding: 10px;
+            font-size: 12px;
+            box-sizing: border-box;
 
         }
-        .spacing{
-
-            border: none;
+        #colombia{
+            background: linear-gradient(to bottom, yellow 0 33.3%, blue 33.3% 66.6%, red 66.6% 100%);
         }
-        .amarillo{
-            background: linear-gradient(yellow,blue,red);
-            background-color: yellow;
+        #francia {
+            background: linear-gradient(to right,
+        red 0 33.33%, white 33.33% 66.66%, blue 66.66% 100%);
         }
-        .azul{
-            background-color: blue;
+        #italia {
+            background: linear-gradient(to right,
+                green 0 33.33%, white 33.33% 66.66%, red 66.66% 100%);
         }
-        .rojo{
-            background-color: red;
+        #alemania {
+            color: white;
+            background: linear-gradient(to bottom,
+                black 0 33.33%, red 33.33% 66.66%, yellow 66.66% 100%);
         }
-        #verde{
-            background-color: green;
+        #japon {
+            background: radial-gradient(circle at center,
+                red 0 38%, white 39%);
         }
-        #negro{
-            background-color: black;
-            color:white;
+        #polonia {
+            background: linear-gradient(to bottom,
+                white 0 50%, red 50% 100%);
         }
-        #circulo{
-            display:flex;
-            align-items: center;
-            justify-content: center;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-        }
+        
     </style>
 </head>
 <body>
     <!-- Colombia-->
-        <div class="amarillo">colombia</div>
-        <div class="azul"></div>
-        <div class="rojo"></div>
-        <div class="spacing"></div>
+    <div class="bandera" id="colombia">colombia</div>
     <!-- Francia-->
-        <div class="rojo">francia</div>
-        <div></div>
-        <div class="azul"></div>
-        <div class="spacing"></div>
+    <div class="bandera" id="francia">francia</div>
     <!-- Italia-->
-        <div id="verde">italia</div>
-        <div ></div>
-        <div class="rojo"></div>
-        <div class="spacing"></div>
+    <div class="bandera" id="italia">italia</div>
     <!-- Alemania-->
-        <div id="negro">alemania</div>
-        <div class="rojo"></div>
-        <div class="amarillo"></div>
-        <div class="spacing"></div>
+    <div class="bandera" id="alemania">alemania</div>
     <!-- Japon-->
-        <div>japon
-        <div class="rojo" id="circulo"></div>
-        </div>
-        <div class="spacing"></div>
+    <div class="bandera" id="japon">japón</div>
     <!-- Polonia-->
-        <div>polonia</div>
-        <div class="rojo"></div>
+    <div class="bandera" id="polonia">polonia</div>
 </body>
 </html>

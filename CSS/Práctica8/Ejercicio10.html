@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 10</title>
+</head>
+<style>
+            * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f4f1ea;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    
+    .contenedor-principal {
+        width: 820px;
+    }
+
+    
+    .tarjeta {
+        width: 300px;
+        height: 250px;
+        border: 10px solid #ffffff;
+        box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.2);
+        position: relative;
+        overflow: hidden;
+        float: left;        
+        margin: 15px;
+        cursor: pointer;
+    }
+    .tarjeta:nth-child(3){
+        clear:both
+    }
+
+    
+    .tarjeta img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition-property: transform;      
+        transition-duration: 0.4s;
+        transition-timing-function: ease-in-out;
+    }
+
+    
+    .mascara {
+        position: absolute;                  
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(218, 124, 15, 0.85);
+        opacity: 0;                         
+        transition-property: opacity;
+        transition-duration: 0.4s;
+        transition-timing-function: ease-in-out;
+        text-align: center;
+        color: #ffffff;
+    }
+
+    .mascara h2 {
+        background-color: rgba(0, 0, 0, 0.85);
+        font-family: Impact, sans-serif;
+        font-size: 20px;
+        padding: 10px;
+        transform: translateY(-100px);       
+        transition-property: transform;
+        transition-duration: 0.4s;
+    }
+
+    
+    .mascara p {
+        font-family: Georgia, serif;
+        font-style: italic;
+        font-size: 13px;
+        padding: 15px 25px;
+        transform: translateY(150px);       
+        transition-property: transform;
+        transition-duration: 0.4s;
+    }
+
+    
+    .mascara a.leer-mas {
+        display: inline-block;
+        background-color: #000000;
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: bold;
+        padding: 8px 16px;
+        opacity: 0;                         
+        transition-property: opacity;
+        transition-duration: 0.5s;
+        transition-delay: 0.1s;             
+    }
+
+    
+
+    .tarjeta:hover img {
+        transform: scale(1.15);             
+    }
+
+    .tarjeta:hover .mascara {
+        opacity: 1;
+    }
+
+    .tarjeta:hover .mascara h2 {
+        transform: translateY(0);
+    }
+
+    .tarjeta:hover .mascara p {
+        transform: translateY(0);
+    }
+
+    .tarjeta:hover .mascara a.leer-mas {
+        opacity: 1;
+    }
+</style>
+<body>
+    <div class="contenedor-principal">
+        
+        <!--Bad Bunny -->
+        <div class="tarjeta">
+            <img src="img/badbunny.webp" alt="Bad Bunny">
+            <div class="mascara">
+                <h2>BAD BUNNY</h2>
+                <p>Artista puertorriqueño referente mundial del trap latino y el reguetón moderno, creador de éxitos globales como Tití Me Preguntó.</p>
+                <a href="#" class="leer-mas">READ MORE</a>
+            </div>
+        </div>
+
+        <!-- Karol G -->
+        <div class="tarjeta">
+            <img src="img/karolg.webp" alt="Karol G">
+            <div class="mascara">
+                <h2>KAROL G</h2>
+                <p>Cantante y compositora colombiana conocida como La Bichota, una de las mayores exponentes femeninas de la música urbana.</p>
+                <a href="#" class="leer-mas">READ MORE</a>
+            </div>
+        </div>
+
+        <!-- Daddy Yankee -->
+        <div class="tarjeta">
+            <img src="img/daddyyankee.webp" alt="Daddy Yankee">
+            <div class="mascara">
+                <h2>DADDY YANKEE</h2>
+                <p>Considerado el Rey del Reguetón y pionero del género a nivel internacional gracias a clásicos históricos como Gasolina.</p>
+                <a href="#" class="leer-mas">READ MORE</a>
+            </div>
+        </div>
+
+        <!--Feid -->
+        <div class="tarjeta">
+            <img src="img/feid.webp" alt="Feid">
+            <div class="mascara">
+                <h2>FEID</h2>
+                <p>Cantante y productor colombiano, también conocido como Ferxxo, destacado por su estilo único y su estética característica.</p>
+                <a href="#" class="leer-mas">READ MORE</a>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

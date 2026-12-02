@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9</title>
+    <style>
+        body{
+            background-image:url("img/anime-voley.webp");
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .balon{
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            top:10px;
+            animation: moverBalon 4.2s
+            ease-in-out 1s forwards;
+        }
+        .jugador{
+            width: 150px;
+            height: 250px;
+            
+            animation: moverJugador 3.4s 
+            cubic-bezier(.18,.75,.32,1) forwards;
+        }
+        @keyframes moverBalon {
+            0% {
+                left: 30%;
+                top: 20%;
+                transform: rotate(0deg);
+            }
+
+            45% {
+                top: 8%;
+                transform: rotate(300deg) scale(1.12);
+            }
+
+            100% {
+                left: 79%;
+                top: 35%;
+                transform: rotate(720deg);
+            }
+        }
+        @keyframes moverJugador {
+            from {
+                left: 12%;
+            }
+
+            65% {
+                transform: translateY(90px) translateX(150px) scale(1.04);
+            }
+
+            to {
+                left: 79%;
+                transform: translateY(-10px) scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="campo">
+
+        <!-- Red de voleibol -->
+        <div class="red"></div>
+
+        <!-- Jugador -->
+        <img class="jugador" src="./img/jugador.png" alt="Jugador de voleibol">
+
+        <!-- Balón -->
+        <img class="balon" src="./img/balon.webp" alt="Balón de voleibol">
+
+    </div>
+</body>
+</html>
