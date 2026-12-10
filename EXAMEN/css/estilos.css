@@ -1,0 +1,185 @@
+/* Ejercicio1 apartado 1*/
+*{
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 1.6rem 10px;
+    color:#333333;
+    background-color: #FFF9EC;
+    margin: none;
+    padding: auto;
+    margin: auto;
+    width: auto;
+}
+
+/*Ejercicio1 apartado 2*/
+
+h1{
+    font-size: 4rem;
+    color: #740001;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+
+}
+
+/*Ejercicio1 apartado 3*/
+
+.lema{
+    font-style: italic;
+    text-align: center;
+    color:  rgba(74, 0, 0, 0.7)
+
+}
+
+/*Ejercicio1 apartado 4*/
+h2, h3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:#740001;
+}
+
+/*Ejercicio1 apartado 5*/
+#catalogo p{
+    text-align: justify;
+        
+}
+
+/*Ejercicio1 apartado 6*/
+.title{
+    color: green;
+    font-style: italic;
+}
+
+/*Ejercicio2 apartado 1*/
+#menu li{
+    list-style-type: none;
+    padding:0;
+    text-align: center;
+    display:inline-block;
+   
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+    padding-left: 1rem;
+    padding-right:1rem;
+}
+a:hover{
+    color:white;
+    background-color: #740001;
+    padding: 0.5rem 1rem;
+}
+
+/*Ejercicio2 apartado2*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td{
+    border: 1px solid #D3A625;
+    padding: 0.8rem;
+}
+thead th{
+    background-color: #740001;
+    color:white;
+}
+
+tbody tr:nth-child(odd){
+    background-color: #F7EBD0
+}
+tr:last-child{
+    text-align: right;
+    font-weight: bold;
+}
+caption{
+    font-style: italic;
+    padding-top: 0.5rem;
+}
+/*Ejercicio2 apartado 3*/
+.intro::first-letter{
+    font-size: 3rem;
+    color: #740001;
+    font-weight: bold;
+}
+
+/*Ejercicio3 apartado 1*/
+main{
+    width: 90%;
+    max-width: 1000px;
+    text-align: center;
+}
+/*Ejercicio3 apartado 2*/
+.tarjeta {
+    float:left;
+    width: 30%;
+    margin: 1.5%;
+    padding: 2rem;
+    border: 2px solid #D3A625;
+    background-color: white;
+}
+/*Ejercicio3 apartado 3*/
+.tarjeta .etiqueta{
+    align-items: right;
+    background-color: green;
+    color:white;
+    font-weight: bold;
+}
+/*Ejercicio3 apartado 4*/
+#saga{
+    clear: both;
+}
+
+/*Ejercicio3 apartado 5*/
+#cabecera{
+    position: fixed;
+    padding: 1rem;
+    z-index: 10;
+}
+/*Ejercicio3 apartado 6*/
+.precio{
+    font-size: 2.4rem;
+    font-weight: bold;
+    text-align: right;
+}
+
+/*Ejercicio4 apartado 1*/
+#cabecera{
+    background: linear-gradient(to right, #FFF9EC,#EED9A8);
+    box-shadow: 0px 2px 6px ;
+}
+h1{
+    text-shadow: 2px 2px 3px ;
+}
+
+/*Ejercicio4 apartado 2*/
+.tarjeta{
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px;
+}
+.etiqueta{
+    width: 50px;
+    height: 50px;
+    border-radius: 5rem;
+    text-align: center;
+}
+
+/*Ejercicio4 apartado 3*/
+.tarjeta :hover{
+     transform: scale(5%);
+}
+
+/*Ejercicio4 apartado 4*/
+
+/*Ejercicio4 apartado 5*/
+.columnas{
+    column-count: 2;
+    column-rule: 1px solid #D3A625;
+    column-gap: 3rem;
+}
+
+/*Ejercicio4 apartado 6*/
+#contacto{
+    text-align: center;
+    padding: 2rem;
+    background-color: #740001;
+    color:white;
+
+}
