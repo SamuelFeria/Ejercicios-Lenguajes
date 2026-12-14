@@ -1,60 +1,39 @@
-
-* {
+body {
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    padding: 20px;
 }
 
 #banner {
-    width: 600px;
+    width: 800px;
     height: 100px;
-    overflow: hidden;
-    position: relative;
-
-    background-image: url("bakbaner.png");
-    background-size: cover;
-    background-position: center;
-
-    animation: moverFondo 6s infinite alternate;
+    overflow: hidden;           
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    background-image: url('bakbaner.png');
+    background-size: 150% auto;  
+    background-repeat: no-repeat;
+    animation: banner 8s ease-in-out infinite alternate;
 }
 
-#banner h2 {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    white-space: nowrap;
+#banner h1 {
+    margin: 0;
     color: white;
-    font-family: Arial, sans-serif;
-    font-size: 25px;
-
-    transform: translate(-50%, -50%);
-    animation: entradaTexto 5s infinite;
+    font-size: 28px;
+    letter-spacing: 1px;
+    animation: texto 8s ease-in-out infinite;
 }
 
-/* Movimiento del fondo */
-@keyframes moverFondo {
-    from {
-        background-position: left center;
-    }
-    to {
-        background-position: right center;
-    }
+/* La imagen de fondo cambia de posición */
+@keyframes banner {
+    from { background-position: 0% 50%; }
+    to   { background-position: 100% 50%; }
 }
 
-/* Entrada y salida del texto */
-@keyframes entradaTexto {
-    0% {
-        left: -100%;
-        transform: translate(0, -50%);
-    }
-
-    40%, 75% {
-        left: 50%;
-        transform: translate(-50%, -50%);
-    }
-
-    100% {
-        left: 110%;
-        transform: translate(0, -50%);
-    }
+/* El texto entra desde la izquierda al centro, se queda y vuelve a salir */
+@keyframes texto {
+    0%   { transform: translateX(-150%); }
+    30%  { transform: translateX(0); }
+    70%  { transform: translateX(0); }
+    100% { transform: translateX(-150%); }
 }
