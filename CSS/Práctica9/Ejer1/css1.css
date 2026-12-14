@@ -1,0 +1,60 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#banner {
+    width: 600px;
+    height: 100px;
+    overflow: hidden;
+    position: relative;
+
+    background-image: url("bakbaner.png");
+    background-size: cover;
+    background-position: center;
+
+    animation: moverFondo 6s infinite alternate;
+}
+
+#banner h2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    white-space: nowrap;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+
+    transform: translate(-50%, -50%);
+    animation: entradaTexto 5s infinite;
+}
+
+/* Movimiento del fondo */
+@keyframes moverFondo {
+    from {
+        background-position: left center;
+    }
+    to {
+        background-position: right center;
+    }
+}
+
+/* Entrada y salida del texto */
+@keyframes entradaTexto {
+    0% {
+        left: -100%;
+        transform: translate(0, -50%);
+    }
+
+    40%, 75% {
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    100% {
+        left: 110%;
+        transform: translate(0, -50%);
+    }
+}
